@@ -1,0 +1,165 @@
+/* style.css — تصميم جميل ونظيف لواجهة Pink Lollypop */
+:root{
+    --pink-600: #ff4da6;
+    --pink-500: #ff66b3;
+    --pink-200: #ffe4f1;
+    --muted: #666;
+    --card-bg: #ffffff;
+    --glass: rgba(255,255,255,0.7);
+  }
+  
+  *{box-sizing:border-box}
+  body{
+    direction: rtl;
+    font-family: "Cairo", sans-serif;
+    margin:0;
+    padding:24px;
+    background: linear-gradient(180deg,#fff6fb 0%, #ffeef6 100%);
+    color:#222;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  
+  /* animated soft background pattern */
+  .animated-bg{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    background: radial-gradient(circle at 10% 20%, rgba(255,138,193,0.08) 0 8%, transparent 9%),
+                radial-gradient(circle at 80% 70%, rgba(255,182,193,0.06) 0 10%, transparent 11%);
+    background-size: 600px 600px;
+    animation: floatBackground 15s linear infinite;
+    opacity: 0.9;
+  }
+  @keyframes floatBackground{
+    0%{ transform: translateY(0px) translateX(0px); }
+    50%{ transform: translateY(-20px) translateX(10px); }
+    100%{ transform: translateY(0px) translateX(0px); }
+  }
+  
+  /* container */
+  .container{
+    max-width:980px;
+    margin:0 auto;
+    padding:26px;
+    border-radius:18px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,244,250,0.9));
+    box-shadow: 0 10px 30px rgba(233,30,99,0.08);
+  }
+  
+  /* heading */
+  h1{
+    margin:0 0 18px 0;
+    color:var(--pink-600);
+    text-align:center;
+    font-size:26px;
+  }
+  
+  /* inputs card */
+  .inputs{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:18px;
+  }
+  
+  /* counter box */
+  .counter-box{
+    width:320px;
+    background:var(--card-bg);
+    border-radius:14px;
+    padding:14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    text-align:center;
+  }
+  
+  /* label + controls */
+  .counter-box label{ color:var(--muted); font-weight:600; display:block; margin-bottom:6px; }
+  .counter-row{ display:flex; justify-content:center; align-items:center; gap:10px; }
+  
+  /* buttons */
+  .btn-action{
+    background:linear-gradient(180deg,var(--pink-500), var(--pink-600));
+    color:white;
+    border:0;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:700;
+    box-shadow: 0 6px 18px rgba(255,77,166,0.12);
+    transition: transform .12s ease, box-shadow .12s ease, opacity .12s;
+  }
+  .btn-action:active{ transform: translateY(1px) scale(.997); }
+  .btn-action.ghost{
+    background: transparent;
+    color:var(--pink-600);
+    border:1px solid rgba(255,138,193,0.28);
+    box-shadow:none;
+  }
+  
+  /* number input */
+  .counter-input{
+    width:86px;
+    padding:8px;
+    border-radius:10px;
+    border:1px solid rgba(0,0,0,0.06);
+    text-align:center;
+    font-size:18px;
+    font-weight:700;
+    background: linear-gradient(180deg,#fff,#fffaf6);
+  }
+  
+  /* end button */
+  .end-btn{
+    display:block;
+    margin:16px auto 0;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:16px;
+    background: linear-gradient(135deg,var(--pink-500),#e91e63);
+    color:white;
+    border:0;
+    cursor:pointer;
+    box-shadow: 0 10px 30px rgba(233,30,99,0.12);
+    transition: transform .14s ease;
+  }
+  .end-btn:active{ transform: translateY(1px); }
+  
+  /* results card */
+  .results{
+    margin-top:18px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  .result-card{
+    width:320px;
+    background: linear-gradient(180deg, rgba(255,242,249,0.9), #fff);
+    border-radius:14px;
+    padding:14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+    text-align:right;
+  }
+  .result-card h2{ margin:0 0 6px 0; color:var(--pink-600); font-size:18px; }
+  .result-line{ margin:8px 0; color:#333; font-weight:600; }
+  .percent{ color:var(--pink-600); font-weight:800; margin-left:6px; }
+  
+  /* responsive */
+  @media (max-width:920px){
+    .inputs{ gap:12px; }
+    .counter-box{ width:45%; min-width:220px; }
+    .result-card{ width:45%; }
+  }
+  @media (max-width:560px){
+    .container{ padding:18px; }
+    .counter-box{ width:100%; }
+    .result-card{ width:100%; text-align:right; }
+    h1{ font-size:20px; }
+  }
+  

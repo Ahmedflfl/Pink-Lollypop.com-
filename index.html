@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تقرير Pink Lollypop</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <div class="container">
+    <h1>تقرير Pink Lollypop اليومي والشهري</h1>
+
+    <div class="inputs">
+      <label>📅 تاريخ اليوم:</label>
+      <input type="date" id="daily-date" />
+
+      <label>👩‍💼 العملاء اللي اشتروا:</label>
+      <div class="counter">
+        <button onclick="changeCount('buyers', -1)">-</button>
+        <input id="buyers" type="number" value="0" min="0" />
+        <button onclick="changeCount('buyers', 1)">+</button>
+      </div>
+
+      <label>🚶‍♂️ العملاء اللي ما اشترهوش:</label>
+      <div class="counter">
+        <button onclick="changeCount('visitors', -1)">-</button>
+        <input id="visitors" type="number" value="0" min="0" />
+        <button onclick="changeCount('visitors', 1)">+</button>
+      </div>
+
+      <label>🧾 عدد الفواتير:</label>
+      <input id="bills" type="number" value="0" min="0" />
+
+      <button class="end-btn" onclick="endDay()">إنهاء اليوم</button>
+    </div>
+
+    <div class="results">
+      <h2>📊 التقرير اليومي</h2>
+      <p id="daily-date-show"></p>
+      <p id="daily-buyers"></p>
+      <p id="daily-visitors"></p>
+      <p id="daily-bills"></p>
+    </div>
+
+    <div class="results">
+      <h2>📅 التقرير الشهري</h2>
+      <label>من:</label>
+      <input type="date" id="fromDate" />
+      <label>إلى:</label>
+      <input type="date" id="toDate" />
+      <button class="end-btn" onclick="showMonthlyReport()">عرض التقرير</button>
+
+      <p id="monthly-buyers"></p>
+      <p id="monthly-visitors"></p>
+      <p id="monthly-bills"></p>
+    </div>
+  </div>
+
+
+  <button class="end-btn" onclick="clearStorage()">🧹 مسح كل البيانات</button>
+
+  <script src="./index.js"></script>
+</body>
+</html>
