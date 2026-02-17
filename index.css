@@ -163,3 +163,10 @@
     h1{ font-size:20px; }
   }
   
+  .next {
+    background: #28a745;
+}
+
+.next:hover {
+    background: #1e7e34;
+}

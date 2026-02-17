@@ -171,4 +171,6 @@
       location.reload(); // يعيد تحميل الصفحة للتصفير الكامل
     }
   }
-  
+  function goToNextPage(){
+    window.location.href = "./report.html";
+}

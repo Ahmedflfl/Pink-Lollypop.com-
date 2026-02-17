@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales Dashboard</title>
+<link rel="stylesheet" href="./report.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📊 حساب نسبة تحقيق التارجت</h2>
+
+    <label>التارجت اليومي</label>
+    <input type="number" id="target" placeholder="ادخل التارجت">
+
+    <div class="grid">
+
+        <div><label>FASHION RAM</label><input type="number" id="fashion_ram" value="0"></div>
+        <div><label>FASHION NEW</label><input type="number" id="fashion_new" value="0"></div>
+        <div><label>FASHION OLD</label><input type="number" id="fashion_old" value="0"></div>
+
+        <div><label>PAJAMA NEW</label><input type="number" id="pajama_new" value="0"></div>
+        <div><label>PAJAMA OLD</label><input type="number" id="pajama_old" value="0"></div>
+        <div><label>PAJAMA KIDS</label><input type="number" id="pajama_kids" value="0"></div>
+
+        <div><label>SHOES SALES</label><input type="number" id="shoes_sales" value="0"></div>
+
+        <div><label>N.B CLOTHES W</label><input type="number" id="nb_clothes" value="0"></div>
+        <div><label>N.B JUVENILE</label><input type="number" id="nb_juvenile" value="0"></div>
+
+        <div><label>EGYPTNEW</label><input type="number" id="egyptnew" value="0"></div>
+        <div><label>OTHER SALES</label><input type="number" id="other_sales" value="0"></div>
+
+    </div>
+
+    <button onclick="calculate()">احسب</button>
+    <button onclick="resetFields()" class="reset">Reset</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script src="./report.js "></script>
+</body>
+</html>
